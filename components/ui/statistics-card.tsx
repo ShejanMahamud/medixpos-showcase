@@ -81,7 +81,7 @@ const Stats = () => {
   return (
     <section className="py-12 sm:py-16 md:py-20 lg:py-24">
       <style>{css}</style>
-      <div className="gradient container px-4 sm:px-6">
+      <div className="gradient w-full mx-auto px-4 sm:px-6">
         <HeadingText
           title="বাংলাদেশের ফার্মেসি মালিকদের বিশ্বাস"
           description="সারাদেশে ৫০০+ ফার্মেসি ব্যবহার করছে MedixPOS। আমাদের গ্রাহকদের সন্তুষ্টির হার দেখুন।"
