@@ -5,6 +5,7 @@ import { RainbowButton } from "./ui/rainbow-button";
 export default function Hero() {
   return (
     <section
+      id="download"
       className="w-full min-h-screen h-full lg:p-4 relative pb-32 sm:pb-40 md:pb-48"
       aria-label="Hero section"
       itemScope
@@ -60,6 +61,7 @@ export default function Hero() {
                 className="w-full sm:w-auto"
               >
                 <RainbowButton
+                  href="https://github.com/Johuniq/products/releases/download/v1.0.0/medixpos-1.0.0-setup.exe"
                   className="text-base sm:text-lg md:text-xl font-bangla p-3 sm:p-4 w-full sm:w-auto"
                   variant={"outline"}
                   size={"lg"}

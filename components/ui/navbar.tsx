@@ -116,6 +116,7 @@ export const Header = () => {
                     className="text-sm  font-bangla p-3 sm:p-4 w-full sm:w-auto"
                     variant={"default"}
                     size={"sm"}
+                    href="https://github.com/Johuniq/products/releases/download/v1.0.0/medixpos-1.0.0-setup.exe"
                   >
                     <IconBrandWindowsFilled className="w-5 h-5 sm:w-6 sm:h-6" />
                     ডাউনলোড করুন

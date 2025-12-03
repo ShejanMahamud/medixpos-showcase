@@ -4,6 +4,7 @@ import { RainbowButton } from "./ui/rainbow-button";
 export function CallToAction() {
   return (
     <div
+      id="contact"
       className="relative mx-auto flex w-full max-w-3xl flex-col justify-between gap-y-6 border-y px-4 py-16 mb-20 bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: "url('/hero_bg.jpg')" }}
     >
@@ -44,6 +45,7 @@ export function CallToAction() {
         <RainbowButton
           className="text-sm sm:text-sm md:text-sm font-bangla p-3 sm:p-4 w-full sm:w-auto"
           size={"lg"}
+          href="https://github.com/Johuniq/products/releases/download/v1.0.0/medixpos-1.0.0-setup.exe"
           variant={"outline"}
         >
           ডাউনলোড করুন

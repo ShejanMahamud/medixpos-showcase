@@ -1,5 +1,6 @@
 import { Slot } from "@radix-ui/react-slot";
 import { cva, VariantProps } from "class-variance-authority";
+import Link from "next/link";
 import React from "react";
 
 import { cn } from "@/lib/utils";
@@ -39,10 +40,22 @@ interface RainbowButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement>,
     VariantProps<typeof rainbowButtonVariants> {
   asChild?: boolean;
+  href?: string;
 }
 
 const RainbowButton = React.forwardRef<HTMLButtonElement, RainbowButtonProps>(
-  ({ className, variant, size, asChild = false, ...props }, ref) => {
+  ({ className, variant, size, asChild = false, href, ...props }, ref) => {
+    if (href) {
+      return (
+        <Link
+          href={href}
+          className={cn(rainbowButtonVariants({ variant, size, className }))}
+        >
+          {props.children}
+        </Link>
+      );
+    }
+
     const Comp = asChild ? Slot : "button";
     return (
       <Comp

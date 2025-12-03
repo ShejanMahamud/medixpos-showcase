@@ -2,69 +2,74 @@
 
 import * as PricingCard from "@/components/ui/pricing-card";
 import { cn } from "@/lib/utils";
-import { Briefcase, Building, CheckCircle2, Users } from "lucide-react";
+import { CheckCircle2, Globe, Monitor, Network } from "lucide-react";
 import { RainbowButton } from "./ui/rainbow-button";
 
 function MultiCards() {
   const plans = [
     {
-      icon: <Users />,
-      description: "ছোট ফার্মেসির জন্য পারফেক্ট",
-      name: "স্ট্যান্ডার্ড",
-      price: "৳৫,৯৯৯",
-      period: "একবার",
-      variant: "outline",
-      features: [
-        "সম্পূর্ণ POS সিস্টেম",
-        "স্টক ম্যানেজমেন্ট",
-        "মেয়াদ ট্র্যাকিং",
-        "কাস্টমার ম্যানেজমেন্ট",
-        "বেসিক রিপোর্টিং",
-        "লাইফটাইম লাইসেন্স",
-        "১ কম্পিউটার",
-        "ফ্রি আপডেট (১ বছর)",
-        "ইমেইল সাপোর্ট",
-      ],
-    },
-    {
-      icon: <Briefcase />,
-      description: "মাঝারি ফার্মেসির জন্য সেরা",
-      name: "প্রফেশনাল",
-      badge: "জনপ্রিয়",
+      icon: <Monitor />,
+      description: "অফলাইন ফার্মেসি ম্যানেজমেন্টের জন্য পারফেক্ট",
+      name: "অফলাইন প্রো",
       price: "৳৯,৯৯৯",
-      original: "৳১২,৯৯৯",
       period: "একবার",
       variant: "default",
+      badge: "এখনই কিনুন",
+      comingSoon: false,
       features: [
-        "সব স্ট্যান্ডার্ড ফিচার",
-        "অ্যাডভান্সড রিপোর্টিং",
-        "মাল্টিপল ইউজার রোল",
-        "সাপ্লাইয়ার ম্যানেজমেন্ট",
-        "প্রেসক্রিপশন ট্র্যাকিং",
-        "লয়্যালটি পয়েন্ট সিস্টেম",
-        "৩ কম্পিউটার পর্যন্ত",
-        "ফ্রি আপডেট (২ বছর)",
-        "প্রায়োরিটি সাপোর্ট",
+        "সম্পূর্ণ POS সিস্টেম ও দ্রুত চেকআউট",
+        "বারকোড স্ক্যানার ও প্রিন্টার সাপোর্ট",
+        "স্টক ও ইনভেন্টরি ম্যানেজমেন্ট",
+        "ব্যাচ ও মেয়াদ ট্র্যাকিং (FIFO/FEFO)",
+        "কাস্টমার ও লয়্যালটি পয়েন্ট সিস্টেম",
+        "সাপ্লাইয়ার লেজার ম্যানেজমেন্ট",
+        "ক্রেডিট সেলস ও পেমেন্ট ট্র্যাকিং",
+        "ড্যাশবোর্ড ও অ্যাডভান্সড রিপোর্টিং",
+        "ব্যাকআপ ও রিস্টোর সিস্টেম",
+        "রোল-বেইজড অ্যাক্সেস কন্ট্রোল",
+        "১ কম্পিউটার লাইসেন্স",
+        "লাইফটাইম ফ্রি আপডেট",
       ],
     },
     {
-      icon: <Building />,
-      name: "এন্টারপ্রাইজ",
-      description: "বড় চেইন ফার্মেসির জন্য",
+      icon: <Globe />,
+      name: "অনলাইন প্রো",
+      description: "ক্লাউড-বেইজড ফার্মেসি ম্যানেজমেন্ট",
       price: "৳১৯,৯৯৯",
-      original: "৳২৪,৯৯৯",
       period: "একবার",
       variant: "outline",
+      badge: "শীঘ্রই আসছে",
+      comingSoon: true,
       features: [
-        "সব প্রফেশনাল ফিচার",
+        "সব অফলাইন প্রো ফিচার",
+        "রিয়েল-টাইম ক্লাউড সিঙ্ক",
         "মাল্টি-ব্রাঞ্চ সাপোর্ট",
-        "কাস্টম ইন্টিগ্রেশন",
-        "ডেডিকেটেড সাপোর্ট",
+        "যেকোনো ডিভাইস থেকে অ্যাক্সেস",
+        "মোবাইল অ্যাপ সাপোর্ট",
+        "রিমোট মনিটরিং",
+        "অটোমেটিক ক্লাউড ব্যাকআপ",
+        "২৪/৭ সাপোর্ট",
+      ],
+    },
+    {
+      icon: <Network />,
+      name: "কাস্টম সলিউশন",
+      description: "আপনার প্রয়োজন অনুযায়ী কাস্টমাইজড",
+      price: "যোগাযোগ করুন",
+      period: "",
+      variant: "outline",
+      badge: "এন্টারপ্রাইজ",
+      comingSoon: false,
+      isCustom: true,
+      features: [
+        "কাস্টম ফিচার ডেভেলপমেন্ট",
+        "API ইন্টিগ্রেশন",
+        "হোয়াইট-লেবেল অপশন",
+        "ডেডিকেটেড সার্ভার",
         "অন-সাইট ট্রেনিং",
         "ডেটা মাইগ্রেশন সাপোর্ট",
-        "আনলিমিটেড ইউজার",
-        "লাইফটাইম ফ্রি আপডেট",
-        "২৪/৭ ফোন সাপোর্ট",
+        "SLA গ্যারান্টি",
+        "প্রায়োরিটি সাপোর্ট",
       ],
     },
   ];
@@ -75,7 +80,7 @@ function MultiCards() {
 
   return (
     <section
-      id="#pricing"
+      id="pricing"
       className="font-bangla pb-10 pt-10 bg-white dark:bg-gray-900"
     >
       <div className="max-w-4xl mx-auto text-center px-4">
@@ -96,7 +101,10 @@ function MultiCards() {
       </div>
       <section className="grid gap-10 p-6 md:grid-cols-3">
         {plans.map((plan) => (
-          <PricingCard.Card className="md:min-w-[260px]" key={plan.name}>
+          <PricingCard.Card
+            className={cn("md:min-w-[260px]", plan.comingSoon && "opacity-75")}
+            key={plan.name}
+          >
             <PricingCard.Header>
               <PricingCard.Plan>
                 <PricingCard.PlanName>
@@ -104,16 +112,20 @@ function MultiCards() {
                   <span className="text-muted-foreground">{plan.name}</span>
                 </PricingCard.PlanName>
                 {plan.badge && (
-                  <PricingCard.Badge>{plan.badge}</PricingCard.Badge>
+                  <PricingCard.Badge
+                    className={cn(
+                      plan.comingSoon &&
+                        "bg-amber-500/10 text-amber-600 dark:text-amber-400"
+                    )}
+                  >
+                    {plan.badge}
+                  </PricingCard.Badge>
                 )}
               </PricingCard.Plan>
               <PricingCard.Price>
                 <PricingCard.MainPrice>{plan.price}</PricingCard.MainPrice>
-                <PricingCard.Period>/{plan.period}</PricingCard.Period>
-                {plan.original && (
-                  <PricingCard.OriginalPrice className="ml-auto">
-                    {plan.original}
-                  </PricingCard.OriginalPrice>
+                {plan.period && (
+                  <PricingCard.Period>/{plan.period}</PricingCard.Period>
                 )}
               </PricingCard.Price>
 
@@ -122,8 +134,13 @@ function MultiCards() {
                 size={"default"}
                 className="w-full"
                 onClick={() => handleClick(plan.name)}
+                disabled={plan.comingSoon}
               >
-                এখনই কিনুন
+                {plan.comingSoon
+                  ? "শীঘ্রই আসছে"
+                  : plan.isCustom
+                  ? "যোগাযোগ করুন"
+                  : "এখনই কিনুন"}
               </RainbowButton>
             </PricingCard.Header>
 
@@ -135,7 +152,12 @@ function MultiCards() {
                 {plan.features.map((item) => (
                   <PricingCard.ListItem key={item}>
                     <CheckCircle2
-                      className="text-foreground h-4 w-4"
+                      className={cn(
+                        "h-4 w-4",
+                        plan.comingSoon
+                          ? "text-muted-foreground"
+                          : "text-foreground"
+                      )}
                       aria-hidden="true"
                     />
                     <span>{item}</span>
